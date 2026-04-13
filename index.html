@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHAD - India Network Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fff;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        button, a, input { font-family: inherit; } /* Reset for consistency */
+        button, .btn-primary, .btn-secondary { font-family: var(--font-btn) !important; }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="container flex justify-between items-center h-full">
+            <div class="flex items-center gap-4">
+                <span class="text-[9px] font-black uppercase tracking-[0.2em] text-slate-500 flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></span>
+                    <span class="text-blue-600">Serving:</span> Delhi • Noida • Ghaziabad • Gurgoan • Faridabad
+                </span>
+            </div>
+            <div class="top-bar-right">
+                <a href="#" class="top-link text-[10px] font-black uppercase tracking-widest text-slate-500 hover:text-blue-600 transition-colors">Careers</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar bg-white relative z-[1000] shadow-sm" id="main-nav">
+        <div class="container flex justify-between items-center">
+            <a href="/" class="logo flex items-center gap-2">
+                <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/03/Banner-Idea--300x81.png" alt="TECHAD Logo"
+                    class="h-10 w-auto">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li class="relative group">
+                    <a href="#"
+                        class="flex items-center gap-1 py-1 text-slate-700 hover:text-blue-600 font-medium transition-colors">
+                        Services <span class="arrow-down text-[10px]"></span>
+                    </a>
+                    <ul
+                        class="absolute top-[100%] left-0 w-64 bg-white shadow-xl rounded-lg py-2 opacity-0 invisible translate-y-2 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 transition-all duration-300 z-[2000] border border-slate-100">
+                        <li class="relative group/sub">
+                            <a href="#"
+                                class="flex items-center justify-between px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700 transition-colors">
+                                Tools <span class="text-[10px]">▶</span>
+                            </a>
+                            <ul
+                                class="absolute left-full top-0 w-64 bg-white shadow-xl rounded-lg py-2 opacity-0 invisible translate-x-2 group-hover/sub:opacity-100 group-hover/sub:visible group-hover/sub:translate-x-0 transition-all duration-300 border border-slate-100">
+                                <li><a href="#"
+                                        class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Performance
+                                        Issues</a></li>
+                                <li><a href="#"
+                                        class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Fixer
+                                        Tools</a></li>
+                                <li><a href="#"
+                                        class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Network
+                                        Troubleshooting Tools</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Networking
+                                IT</a></li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">AMC</a>
+                        </li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">IT
+                                Infrastructure</a></li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Hardware
+                                Rental & Support</a></li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Remote
+                                Support</a></li>
+                        <li><a href="#"
+                                class="block px-4 py-2 text-sm text-slate-600 hover:bg-blue-50 hover:text-blue-700">Software
+                                Solutions</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">News & Stories</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-cta">
+                <a href="https://recodeux.com" class="btn-primary">RecodeUX.com</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative min-h-[calc(100vh-100px)] flex flex-col justify-between bg-white overflow-hidden">
+        <div
+            class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/4 w-[600px] h-[600px] bg-blue-50 rounded-full blur-3xl opacity-50">
+        </div>
+
+        <!-- Hero Content Area -->
+        <div class="container mx-auto px-6 relative z-10 flex flex-col lg:flex-row items-center flex-grow py-12">
+            <div class="lg:w-3/5 text-left">
+                <div
+                    class="inline-block px-5 py-2 mb-6 text-[10px] font-black tracking-[0.2em] text-blue-600 uppercase bg-blue-50/50 rounded-full border border-blue-100">
+                    Delhi • Noida • Faridabad • Ghaziabad • Gurugram
+                </div>
+
+                <h1 class="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-6 tracking-tight">
+                    IT Solutions Your <br />
+                    <span class="text-blue-600">Business Can Rely On</span>
+                </h1>
+
+                <p class="text-xl text-slate-600 max-w-2xl mb-10 leading-relaxed">
+                    We deliver comprehensive IT solutions for growing businesses, empowering you to concentrate on what
+                    truly matters—<span class="font-semibold text-slate-900">driving your success.</span>
+                </p>
+
+                <div class="flex flex-wrap gap-4">
+                    <button
+                        class="px-10 py-5 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-2xl transition-all shadow-xl hover:shadow-blue-300 transform hover:-translate-y-1 flex items-center group">
+                        Contact Us
+                        <svg class="h-5 w-5 ml-2 transition-transform group-hover:translate-x-1" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                        </svg>
+                    </button>
+                    <button
+                        class="px-10 py-5 bg-white border-2 border-slate-200 hover:border-blue-600 hover:text-blue-600 text-slate-700 font-bold rounded-2xl transition-all shadow-sm transform hover:-translate-y-1">
+                        Read Reviews
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:w-2/5 flex justify-end items-center mt-16 lg:mt-0 relative group">
+                <div
+                    class="absolute -inset-4 bg-blue-100 rounded-full blur-3xl opacity-40 group-hover:opacity-60 transition-opacity duration-700">
+                </div>
+                <div class="relative">
+                    <div
+                        class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl blur opacity-25">
+                    </div>
+                    <img loading="lazy" src="techad-hero.png" alt="IT Technician Repairing Laptop"
+                        class="relative rounded-3xl shadow-2xl w-full object-cover">
+                    <div
+                        class="absolute -bottom-6 -left-6 bg-white p-5 rounded-2xl shadow-2xl flex items-center gap-4 animate-bounce">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white shadow-lg">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Response Time</p>
+                            <p class="text-base font-extrabold text-slate-800">Under 60 Mins</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trust Bar (At the bottom of 100vh area) -->
+        <!-- Service Quality Bar -->
+        <div class="bg-slate-50/50 backdrop-blur-sm border-t border-slate-100 py-8 mt-auto">
+            <div
+                class="container mx-auto px-6 flex flex-wrap justify-center md:justify-between items-center gap-8 lg:gap-12">
+
+                <div class="flex items-center gap-3 group">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <span class="text-[11px] font-black text-slate-500 uppercase tracking-widest">Fast Services</span>
+                </div>
+
+                <div class="flex items-center gap-3 group">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <span class="text-[11px] font-black text-slate-500 uppercase tracking-widest">Reliability</span>
+                </div>
+
+                <div class="flex items-center gap-3 group">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    <span class="text-[11px] font-black text-slate-500 uppercase tracking-widest">Expert Support</span>
+                </div>
+
+                <div class="flex items-center gap-3 group">
+                    <div
+                        class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center text-blue-600 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                    </div>
+                    <span class="text-[11px] font-black text-slate-500 uppercase tracking-widest">On-Site
+                        Deployment</span>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </header>
+
+
+    <!-- section 2  -->
+
+    <section class="relative py-24 bg-slate-50 overflow-hidden">
+        <div class="absolute top-0 left-0 w-full h-full opacity-40 pointer-events-none">
+            <div class="absolute top-[-10%] left-[-5%] w-96 h-96 bg-blue-200 rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] right-[-5%] w-96 h-96 bg-red-100 rounded-full blur-[120px]"></div>
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+
+                <div class="lg:w-1/2 grid grid-cols-2 gap-x-6 gap-y-10">
+                    <div
+                        class="p-8 bg-white rounded-3xl shadow-sm border border-slate-100 transform hover:-translate-y-2 transition-transform duration-300">
+                        <div
+                            class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center mb-6 shadow-lg shadow-blue-200">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-3xl font-bold text-slate-900 mb-1">5+ Years</h4>
+                        <p class="text-xs text-slate-500 font-bold uppercase tracking-widest">Industry Experience</p>
+                    </div>
+
+                    <div
+                        class="mt-12 p-8 bg-white rounded-3xl shadow-sm border border-slate-100 transform hover:-translate-y-2 transition-transform duration-300">
+                        <div
+                            class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-3xl font-bold text-slate-900 mb-1">Genuine</h4>
+                        <p class="text-xs text-slate-500 font-bold uppercase tracking-widest">Spares & Components</p>
+                    </div>
+
+                    <div
+                        class="p-8 bg-blue-600 rounded-3xl shadow-lg shadow-blue-200 transform hover:-translate-y-2 transition-transform duration-300 text-white">
+                        <div class="w-12 h-12 bg-white/20 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold mb-1">On-Site</h4>
+                        <p class="text-xs text-blue-100 font-bold uppercase tracking-widest">Expert Deployment</p>
+                    </div>
+
+                    <div
+                        class="p-8 bg-slate-900 rounded-3xl shadow-lg shadow-slate-200 transform hover:-translate-y-2 transition-transform duration-300 text-white">
+                        <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                            </svg>
+                        </div>
+                        <h4 class="text-2xl font-bold mb-1">AMC Plans</h4>
+                        <p class="text-xs text-slate-400 font-bold uppercase tracking-widest">Maintenance Support</p>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2">
+                    <h2 class="text-4xl lg:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">
+                        Technology Solutions <br />
+                        <span class="text-blue-600">Tailored to Your Needs</span>
+                    </h2>
+
+                    <p class="text-slate-600 text-lg leading-relaxed mb-6">
+                        Irrespective of the size of your team, there is one aspect of this process we would like you not
+                        to
+                        worry about, i.e. <span class="text-blue-600 font-bold">IT.</span>
+                    </p>
+
+                    <p class="text-slate-600 text-lg leading-relaxed mb-8">
+                        Our experts have worked with multiple organisations at various stages. They are in-sync with the
+                        best and
+                        the latest in the industry, and are in the perfect position to build and maintain
+                        <span class="font-semibold text-slate-900">IT-Infra of your business.</span>
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-6">
+                        <button
+                            class="px-8 py-4 bg-blue-600 text-white font-bold rounded-2xl hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-200 flex items-center group">
+                            Get Started Today
+                            <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                        </button>
+                        <a href="#"
+                            class="text-slate-900 font-bold border-b-2 border-blue-600 pb-1 hover:text-blue-700 transition-colors">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Services -->
+    <section class="py-32 bg-slate-50 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-blue-50/50 rounded-full blur-[120px] -z-10"></div>
+        <div class="container mx-auto px-6">
+
+            <!-- Centered Header -->
+            <div class="text-center mb-24 max-w-2xl mx-auto">
+                <span class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 block">Services</span>
+                <h2 class="text-5xl lg:text-6xl font-black text-slate-900 mb-6 leading-tight">What We Offer</h2>
+                <p class="text-slate-500 text-lg leading-relaxed">
+                    Optimize Your Business Operations with Premium IT Hardware and Reliable Networking Solutions.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Service Card 1 -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071a9.05 9.05 0 0112.728 0M6.343 6.343a12.011 12.011 0 0116.97 0" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        Networking Sales, Deployment and Support
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        This time it is your office server, or switches, or maybe it's the cables that need repair or
+                        has to be replaced entirely. Certainly the simplest thing you can do in this situation is call
+                        us. We sell, deploy and offer post-deployment support.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 5000.00
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        Annual Maintenance Contract
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Laptops, Desktops, Firewalls, Servers- these need regular checks and troubleshooting. You can
+                        bypass the hassle of looking for a vendor and renegotiating terms in critical moments by
+                        subscribing to our AMCs.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 1400/sys
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        IT-Infra Consultants
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        You are planning your new office, or looking to upgrade existing infrastructure. We advise on
+                        what you actually need or how much it may cost and help you save time and money. Wade through
+                        whatever follows effortlessly.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 2000.00
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        Hardware Rental, Sales, and Support
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Fixed or rental options for systems. We have you covered for all your hardware planning needs,
+                        from laptops to high-end servers with full post-sale support.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 600/vis
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        Remote Troubleshooting
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Latest remote technologies to diagnose and fix problems quickly, minimizing downtime for your
+                        team regardless of your location.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 300/call
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service Card 6 (Special) -->
+                <div
+                    class="group relative p-10 rounded-[40px] bg-white border border-slate-100 hover:border-blue-600 transition-all duration-500 shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transform hover:-translate-y-3 overflow-hidden flex flex-col items-center text-center">
+                    <div
+                        class="absolute top-0 left-0 w-full h-1.5 bg-blue-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500">
+                    </div>
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-blue-600 group-hover:text-white group-hover:rotate-[15deg] transition-all duration-500">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+                        </svg>
+                    </div>
+                    <h3
+                        class="text-2xl font-bold text-slate-900 mb-4 group-hover:text-blue-600 transition-colors leading-tight">
+                        Software Licensing (Sales)
+                    </h3>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-10 flex-grow">
+                        Google Workspace, Office 365, Adobe, Corel. Professional deployment at industry-best rates with
+                        genuine licensing and expert setup.
+                    </p>
+                    <div class="mt-auto">
+                        <button
+                            class="px-8 py-3 bg-blue-600 text-white font-bold rounded-full shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all">
+                            Starts at ₹ 120.00
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- services end  -->
+
+    <!-- recodeux promotional section -->
+    <section class="py-24 px-6 bg-white relative overflow-hidden">
+        <div class="container mx-auto">
+            <div
+                class="relative group rounded-[3rem] overflow-hidden bg-slate-900 min-h-[500px] flex items-center shadow-2xl transition-all duration-700">
+                <!-- Background Image & Effects -->
+                <div class="absolute inset-0 z-0 overflow-hidden">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80"
+                        alt="Tech Network"
+                        class="w-full h-full object-cover opacity-30 grayscale group-hover:scale-110 transition-transform duration-1000">
+                    <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent"></div>
+                    <div
+                        class="absolute inset-y-0 right-0 w-1/2 bg-gradient-to-l from-blue-600/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000">
+                    </div>
+                </div>
+
+                <!-- Floating Visual Elements -->
+                <div class="absolute top-10 right-10 w-64 h-64 bg-blue-600/20 rounded-full blur-[100px] animate-pulse">
+                </div>
+                <div class="absolute bottom-10 left-10 w-48 h-48 bg-purple-600/10 rounded-full blur-[80px]"></div>
+
+                <div class="container relative z-10 px-12 md:px-20 grid lg:grid-cols-2 gap-16 items-center">
+                    <div class="animate-in fade-in slide-in-from-left duration-700">
+                        <div
+                            class="inline-flex items-center gap-2 px-4 py-2 border border-blue-500/30 rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold uppercase tracking-wider mb-8">
+                            <span class="relative flex h-2 w-2">
+                                <span
+                                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                            </span>
+                            Premium Web Division
+                        </div>
+
+                        <h3 class="text-4xl md:text-5xl font-black text-white leading-[1.2] mb-6">
+                            Beyond Infrastructure. <br />
+                            <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-400">Digital
+                                Transformation.</span>
+                        </h3>
+
+                        <p class="text-slate-400 text-lg leading-relaxed mb-10 max-w-lg">
+                            Elevate your brand presence with our premium web development division. From sophisticated
+                            SaaS interfaces to high-converting brand experiences.
+                        </p>
+
+                        <div class="flex flex-wrap gap-5">
+                            <a href="https://recodeux.com" target="_blank"
+                                class="px-8 py-4 bg-blue-600 text-white rounded-2xl font-bold shadow-lg shadow-blue-900/40 hover:bg-blue-500 hover:shadow-blue-500/40 transition-all duration-300 transform hover:-translate-y-1">
+                                Explore RecodeUX
+                            </a>
+                            <a href="#"
+                                class="px-8 py-4 bg-white/5 border border-white/10 text-white rounded-2xl font-semibold backdrop-blur-md hover:bg-white/10 transition-all duration-300">
+                                View Portfolio
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hidden lg:flex justify-center items-center relative py-12">
+                        <!-- Logo Glass Card -->
+                        <div
+                            class="relative p-12 rounded-[2.5rem] bg-white/[0.03] border border-white/10 backdrop-blur-xl shadow-2xl transform group-hover:rotate-2 group-hover:scale-105 transition-all duration-700">
+                            <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/06/e-1.avif" alt="RecodeUX"
+                                class="h-40 w-auto drop-shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+
+                            <!-- Internal Stats Badge -->
+                            <div
+                                class="absolute -bottom-6 -right-6 p-4 rounded-2xl bg-slate-900 border border-slate-800 shadow-xl">
+                                <p class="text-blue-400 text-[10px] font-black uppercase tracking-widest mb-1">Active
+                                    Projects</p>
+                                <p class="text-white text-xl font-black">20+</p>
+                            </div>
+                        </div>
+
+                        <!-- Accent Rings -->
+                        <div
+                            class="absolute -z-10 w-80 h-80 rounded-full border border-white/5 animate-[spin_20s_linear_infinite]">
+                        </div>
+                        <div
+                            class="absolute -z-10 w-96 h-96 rounded-full border border-white/5 animate-[spin_30s_linear_infinite_reverse]">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- annoucment  -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <div class="absolute top-0 left-0 w-1/3 h-1/3 bg-blue-50/40 rounded-full blur-[120px] -z-10"></div>
+
+        <div class="container mx-auto px-6">
+
+            <div class="relative mb-20">
+                <span
+                    class="absolute -top-12 left-0 text-[7rem] lg:text-[10rem] font-black text-slate-100 select-none pointer-events-none tracking-tighter -z-10 uppercase">
+                    News
+                </span>
+
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8 relative z-10">
+                    <div class="lg:w-2/3">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-10 h-[2px] bg-blue-600"></span>
+                            <span class="text-[11px] font-bold tracking-[0.3em] text-blue-600 uppercase">
+                                What's New at Tech-AD
+                            </span>
+                        </div>
+                        <h2 class="text-4xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
+                            Latest <span class="text-blue-600">Announcements</span>
+                        </h2>
+                    </div>
+                    <div class="lg:w-1/3">
+                        <p class="text-slate-500 font-medium">
+                            Stay updated with the latest launches, seasonal offers, and corporate milestones from your
+                            trusted IT provider.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+
+                <div
+                    class="group relative bg-slate-50 rounded-[2.5rem] overflow-hidden border border-slate-100 flex flex-col md:flex-row hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500">
+                    <div class="md:w-2/5 relative overflow-hidden h-64 md:h-auto">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/02/Desktop-Sale.avif" alt="Desktop Sale"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-4 left-4">
+                            <span
+                                class="px-4 py-1.5 bg-blue-600 text-white text-[10px] font-black uppercase rounded-full shadow-lg">New
+                                Offer</span>
+                        </div>
+                    </div>
+                    <div class="md:w-3/5 p-8 flex flex-col justify-center">
+                        <h4 class="text-2xl font-black text-slate-900 mb-3 group-hover:text-blue-600 transition-colors">
+                            Exclusive Desktop Sale</h4>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">
+                            Reliable systems custom-built for high-performance home and office environments. Quality
+                            hardware with Tech-AD's signature support.
+                        </p>
+                        <div class="flex items-center justify-between mt-auto">
+                            <div class="flex flex-col">
+                                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Starting
+                                    at</span>
+                                <span class="text-2xl font-black text-slate-900">₹ 22,000</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 rounded-full bg-white border border-slate-200 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-all duration-300">
+                                →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-slate-900 rounded-[2.5rem] overflow-hidden border border-slate-800 flex flex-col md:flex-row hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500">
+                    <div
+                        class="md:w-2/5 relative overflow-hidden h-64 md:h-auto bg-white flex items-center justify-center p-8">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/02/image-3.avif" alt="ReCodeUX Logo"
+                            class="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-105">
+                        <div class="absolute top-4 left-4">
+                            <span
+                                class="px-4 py-1.5 bg-blue-600 text-white text-[10px] font-black uppercase rounded-full shadow-lg">New
+                                Launch</span>
+                        </div>
+                    </div>
+                    <div class="md:w-3/5 p-8 flex flex-col justify-center">
+                        <h4
+                            class="text-2xl font-black text-white mb-3 group-hover:text-blue-500 transition-colors tracking-tight leading-tight">
+                            Introducing ReCodeUX</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            Our new specialized vertical focusing entirely on Web Development, Domain Management, and
+                            User Experience solutions.
+                        </p>
+                        <div class="mt-auto">
+                            <a href="https://recodeux.com" target="_blank"
+                                class="inline-flex items-center gap-2 text-white font-bold text-sm border-b-2 border-blue-600 pb-1 hover:text-blue-500 hover:border-white transition-all">
+                                Visit recodeux.com <span>🌐</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- annoucment  -->
+
+    <!-- clients  -->
+    <section class="py-32 bg-slate-50 relative overflow-hidden">
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-[radial-gradient(#e2e8f0_1px,transparent_1px)] [background-size:40px_40px] opacity-30 -z-10">
+        </div>
+
+        <div class="container mx-auto px-6">
+
+            <div class="relative mb-20 text-center">
+                <span
+                    class="absolute -top-10 left-1/2 -translate-x-1/2 text-[7rem] lg:text-[10rem] font-black text-slate-200/40 select-none pointer-events-none tracking-tighter -z-10 uppercase">
+                    Trust
+                </span>
+
+                <div class="relative z-10">
+                    <div class="flex items-center justify-center gap-3 mb-4">
+                        <span class="w-8 h-[2px] bg-blue-600"></span>
+                        <span class="text-[11px] font-bold tracking-[0.3em] text-blue-600 uppercase">Our Clients</span>
+                        <span class="w-8 h-[2px] bg-blue-600"></span>
+                    </div>
+                    <h2 class="text-4xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight mb-4">
+                        Those We <span class="text-blue-600">Support</span>
+                    </h2>
+                    <p class="text-slate-500 font-medium text-lg max-w-2xl mx-auto">
+                        Businesses That Trust Us With Their Tech
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6">
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/1.avif" alt="Vipul Sameer Agencies LLP"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Vipul Sameer Agencies LLP
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/2.avif" alt="Valplast Technologies Ltd."
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Valplast Technologies Ltd.
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/3.avif" alt="Sheel Biotech Limited"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Sheel Biotech Limited
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/4.avif" alt="Ghar Tak Service"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        AJGTS Services Private Limited
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/5.avif" alt="Green Aero Propulsion"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Green Aero Propulsion
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/6.avif" alt="Dutta Press"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Dutta Press
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/7.avif" alt="IFIRM Projects"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        IFIRM Projects Private Limited
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/8.avif" alt="AYRAS Logistics"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        AYRAS Logistics Private Limited
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/9.avif" alt="PRable Global"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        PRable Global Private Limited
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/10.avif" alt="MD Air & Ocean Freight"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        MD Air & Ocean Freight
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/reupyog-1.avif" alt="Reupyog"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Reupyog
+                    </div>
+                </div>
+
+                <div
+                    class="group relative bg-white p-8 rounded-3xl border border-slate-100 flex items-center justify-center min-h-[160px] transition-all duration-500 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-1">
+                    <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/08/12.avif" alt="Lucas Indian Service"
+                        class="max-h-24 w-auto grayscale group-hover:grayscale-0 transition-all duration-500 opacity-60 group-hover:opacity-100 scale-95 group-hover:scale-105">
+                    <div
+                        class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] font-bold px-3 py-1 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">
+                        Lucas Indian Service LTD
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- reviews section -->
+    <section class="py-32 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-6">
+
+            <!-- Header -->
+            <div class="text-center mb-20 max-w-2xl mx-auto">
+                <span class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 block">What They Say</span>
+                <h2 class="text-4xl lg:text-5xl font-black text-slate-1000">Customer Reviews</h2>
+            </div>
+
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Google Rating Summary (Sticky-like side card) -->
+                <div
+                    class="lg:w-1/4 flex flex-col items-center lg:items-start text-center lg:text-left p-8 bg-slate-50 rounded-[2.5rem] border border-slate-100">
+                    <div class="w-16 h-16 bg-white rounded-2xl shadow-sm flex items-center justify-center mb-6">
+                        <svg class="w-10 h-10" viewBox="0 0 24 24">
+                            <path fill="#4285F4"
+                                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                            <path fill="#34A853"
+                                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                            <path fill="#FBBC05"
+                                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.23.81-.61z" />
+                            <path fill="#EA4335"
+                                d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                        </svg>
+                    </div>
+                    <h4 class="text-xl font-black text-slate-900 mb-2">TECH-AD INDIA</h4>
+                    <p class="text-slate-500 text-sm mb-4">Network Solutions</p>
+
+                    <div class="flex items-center gap-2 mb-2">
+                        <span class="text-3xl font-black text-slate-900">4.9</span>
+                        <div class="flex text-yellow-500">
+                            <span class="text-xl">★★★★★</span>
+                        </div>
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-8">Google Rating</p>
+
+                    <a href="https://www.google.com/search?q=tech-ad+india+network+solutions+reviews" target="_blank"
+                        class="flex items-center gap-3 px-6 py-3 bg-blue-600 text-white rounded-full font-bold shadow-lg shadow-blue-200 hover:bg-blue-700 transition-all text-sm group">
+                        Review us on Google
+                        <span class="group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                </div>
+
+                <!-- Scrolling Marquee -->
+                <div class="lg:w-3/4 w-full relative h-[450px] overflow-hidden">
+                    <div
+                        class="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none">
+                    </div>
+                    <div
+                        class="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none">
+                    </div>
+
+                    <!-- Marquee Container -->
+                    <div class="flex gap-8 py-10 animate-marquee whitespace-nowrap group hover:pause-marquee">
+
+                        <!-- Review Card 1 -->
+                        <div
+                            class="inline-block w-[350px] bg-slate-50 border border-slate-100 p-8 rounded-[2rem] whitespace-normal flex flex-col">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-lg">
+                                    P</div>
+                                <div>
+                                    <h5 class="font-black text-slate-900">Pallav Negi</h5>
+                                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">2 months
+                                        ago</p>
+                                </div>
+                            </div>
+                            <div class="text-yellow-500 mb-4 text-xs">★★★★★</div>
+                            <p class="text-slate-500 text-sm leading-relaxed mb-6">"I am very satisfied with the service
+                                provided. They completed the work promptly without any unnecessary delays and returned
+                                my laptop as quickly as possible. The issue was with the power button, which was not
+                                functioning."</p>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-[10px] font-bold text-blue-600 uppercase">Verified Review</span>
+                                <svg class="w-4 h-4 text-slate-300" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 2 -->
+                        <div
+                            class="inline-block w-[350px] bg-slate-50 border border-slate-100 p-8 rounded-[2rem] whitespace-normal flex flex-col">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold text-lg">
+                                    P</div>
+                                <div>
+                                    <h5 class="font-black text-slate-900">Prerana Bisht</h5>
+                                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">5 months
+                                        ago</p>
+                                </div>
+                            </div>
+                            <div class="text-yellow-500 mb-4 text-xs">★★★★★</div>
+                            <p class="text-slate-500 text-sm leading-relaxed mb-6">"Had a great experience here. My
+                                laptop suddenly stopped turning on, and they diagnosed the issue quickly. The repair was
+                                done within a stipulated time and the pricing was fair. Definitely recommend them."</p>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-[10px] font-bold text-blue-600 uppercase">Verified Review</span>
+                                <svg class="w-4 h-4 text-slate-300" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 3 -->
+                        <div
+                            class="inline-block w-[350px] bg-slate-50 border border-slate-100 p-8 rounded-[2rem] whitespace-normal flex flex-col">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-lg">
+                                    O</div>
+                                <div>
+                                    <h5 class="font-black text-slate-900">ops mdfreightindia</h5>
+                                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">5 months
+                                        ago</p>
+                                </div>
+                            </div>
+                            <div class="text-yellow-500 mb-4 text-xs">★★★★★</div>
+                            <p class="text-slate-500 text-sm leading-relaxed mb-6">"The service provided by Tech-Ad
+                                India Network Solutions was excellent. The team was professional, responsive, and
+                                handled the work efficiently. Overall, I’m very satisfied with their support and timely
+                                resolution."</p>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-[10px] font-bold text-blue-600 uppercase">Verified Review</span>
+                                <svg class="w-4 h-4 text-slate-300" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Review Card 4 -->
+                        <div
+                            class="inline-block w-[350px] bg-slate-50 border border-slate-100 p-8 rounded-[2rem] whitespace-normal flex flex-col">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-purple-600 text-white flex items-center justify-center font-bold text-lg">
+                                    S</div>
+                                <div>
+                                    <h5 class="font-black text-slate-900">Sunil Kumar choubey</h5>
+                                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">2 months
+                                        ago</p>
+                                </div>
+                            </div>
+                            <div class="text-yellow-500 mb-4 text-xs">★★★★★</div>
+                            <p class="text-slate-500 text-sm leading-relaxed mb-6">"This company offers truly remarkable
+                                service and pays great attention to customer satisfaction. Excellent collaboration and
+                                attention to detail throughout the process."</p>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-[10px] font-bold text-blue-600 uppercase">Verified Review</span>
+                                <svg class="w-4 h-4 text-slate-300" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate set for infinite loop effect -->
+                        <div
+                            class="inline-block w-[350px] bg-slate-50 border border-slate-100 p-8 rounded-[2rem] whitespace-normal flex flex-col">
+                            <div class="flex items-center gap-4 mb-6">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-lg">
+                                    C</div>
+                                <div>
+                                    <h5 class="font-black text-slate-900">chetan arora</h5>
+                                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-wider">5 months
+                                        ago</p>
+                                </div>
+                            </div>
+                            <div class="text-yellow-500 mb-4 text-xs">★★★★★</div>
+                            <p class="text-slate-500 text-sm leading-relaxed mb-6">"Thanks Atul. Really great job done
+                                by you. I was unable to access to the system and after 3 IT professionals who could not
+                                solve the issue, you solved it perfectly."</p>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-[10px] font-bold text-blue-600 uppercase">Verified Review</span>
+                                <svg class="w-4 h-4 text-slate-300" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- CSS for Marquee -->
+                    <style>
+                        @keyframes marquee {
+                            0% {
+                                transform: translateX(0);
+                            }
+
+                            100% {
+                                transform: translateX(calc(-350px * 5 - 2rem * 5));
+                            }
+                        }
+
+                        .animate-marquee {
+                            display: flex;
+                            width: max-content;
+                            animation: marquee 40s linear infinite;
+                        }
+
+                        .pause-marquee {
+                            animation-play-state: paused;
+                        }
+                    </style>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-32 bg-slate-50 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-1/3 bg-blue-50/40 rounded-full blur-[120px] -z-10"></div>
+
+        <div class="container mx-auto px-6">
+            <!-- Header -->
+            <div class="text-center mb-20 max-w-2xl mx-auto">
+                <span class="text-blue-600 font-bold uppercase tracking-widest text-sm mb-4 block">Tech-AD Blog</span>
+                <h2 class="text-4xl lg:text-5xl font-black text-slate-1000">Popular Posts</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Blog Card 1 -->
+                <div
+                    class="group bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2026/03/hdd-disco-duro-diferencias-cmr-smr-pmr-600x320.avif"
+                            alt="HDD Technology"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6">
+                            <span
+                                class="px-4 py-1.5 bg-blue-600 text-white text-[10px] font-black uppercase rounded-full shadow-lg">Hardware
+                                Guide</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="text-[11px] font-bold text-slate-400">March 23, 2026</span>
+                            <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+                            <span class="text-[11px] font-bold text-blue-600 uppercase tracking-wider">Tech-AD
+                                Team</span>
+                        </div>
+                        <h3
+                            class="text-xl font-black text-slate-900 mb-4 leading-tight group-hover:text-blue-600 transition-colors">
+                            Which HDD Technology Should You Choose? – SMR vs CMR vs PMR
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                            If you’ve ever bought a hard disk drive for a NAS, server, or even a desktop PC, you might
+                            have noticed unexpectedly slow write speeds...
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-2 text-slate-900 font-black text-sm group/btn">
+                            Read Full Article
+                            <span
+                                class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center group-hover/btn:bg-blue-600 group-hover/btn:text-white transition-all duration-300">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div
+                    class="group bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2026/03/Project-Walkthrough-600x508.avif"
+                            alt="Network Infrastructure"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6">
+                            <span
+                                class="px-4 py-1.5 bg-blue-600 text-white text-[10px] font-black uppercase rounded-full shadow-lg">Case
+                                Study</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="text-[11px] font-bold text-slate-400">March 16, 2026</span>
+                            <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+                            <span class="text-[11px] font-bold text-blue-600 uppercase tracking-wider">Tech-AD
+                                Team</span>
+                        </div>
+                        <h3
+                            class="text-xl font-black text-slate-900 mb-4 leading-tight group-hover:text-blue-600 transition-colors">
+                            Office Network Infrastructure – Site Planning Walkthrough
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                            Tech-AD India Network Solutions performed an on-site assessment for a commercial office in
+                            Delhi-NCR, planning robust IT infrastructure...
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-2 text-slate-900 font-black text-sm group/btn">
+                            Read Full Article
+                            <span
+                                class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center group-hover/btn:bg-blue-600 group-hover/btn:text-white transition-all duration-300">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3 -->
+                <div
+                    class="group bg-white rounded-[2.5rem] overflow-hidden border border-slate-100 hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 flex flex-col">
+                    <div class="relative h-64 overflow-hidden">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2026/03/Desktop-Ad-600x600.avif"
+                            alt="Desktop vs Laptop"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6">
+                            <span
+                                class="px-4 py-1.5 bg-blue-600 text-white text-[10px] font-black uppercase rounded-full shadow-lg">Productivity</span>
+                        </div>
+                    </div>
+                    <div class="p-8 flex flex-col flex-grow">
+                        <div class="flex items-center gap-4 mb-6">
+                            <span class="text-[11px] font-bold text-slate-400">March 13, 2026</span>
+                            <span class="w-1 h-1 bg-slate-300 rounded-full"></span>
+                            <span class="text-[11px] font-bold text-blue-600 uppercase tracking-wider">Tech-AD
+                                Team</span>
+                        </div>
+                        <h3
+                            class="text-xl font-black text-slate-900 mb-4 leading-tight group-hover:text-blue-600 transition-colors">
+                            Desktop vs Laptop: Which Should You Choose for Intensive Work?
+                        </h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-8 flex-grow">
+                            Is a laptop really the right choice for intensive work at home? For most people, the answer
+                            is no. Desktops consistently outperform...
+                        </p>
+                        <a href="#" class="inline-flex items-center gap-2 text-slate-900 font-black text-sm group/btn">
+                            Read Full Article
+                            <span
+                                class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center group-hover/btn:bg-blue-600 group-hover/btn:text-white transition-all duration-300">→</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Footer -->
+    <footer class="bg-slate-50 pt-24 pb-12 border-t border-slate-200">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8 mb-20">
+
+                <!-- Column 1: Company Info -->
+                <div class="flex flex-col gap-6">
+                    <a href="/" class="logo flex items-center gap-2 mb-2">
+                        <img loading="lazy" src="https://techad.in/wp-content/uploads/2025/03/Banner-Idea--300x81.png"
+                            alt="TECHAD Logo" class="h-10 w-auto">
+                    </a>
+                    <div class="space-y-6">
+                        <div>
+                            <h5 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Head Office
+                            </h5>
+                            <p class="text-sm text-slate-600 leading-relaxed">616A, 6th Floor, Devika Tower,<br>Nehru
+                                Place, New Delhi, Delhi 110019</p>
+                        </div>
+                        <div>
+                            <h5 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Regd.
+                                office</h5>
+                            <p class="text-sm text-slate-600 leading-relaxed">Top Floor, Plot No D-4, Sector-2,
+                                Chiranjiv Vihar, Shastri Nagar, Ghaziabad, Uttar Pradesh 201002</p>
+                        </div>
+                        <div>
+                            <h5 class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Service
+                                Branch</h5>
+                            <p class="text-sm text-slate-600 leading-relaxed">Sohna Road, Gurugram, Haryana-122018</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Contact -->
+                <div class="flex flex-col gap-8">
+                    <div>
+                        <h5 class="text-lg font-black text-slate-900 mb-6">Connect With Us</h5>
+                        <div class="flex flex-col gap-3">
+                            <h6 class="text-[11px] font-bold text-slate-400 uppercase mb-1">Phone:</h6>
+                            <a href="tel:+917762088957"
+                                class="inline-flex items-center justify-center px-6 py-2.5 bg-blue-600 text-white rounded-full text-xs font-bold hover:bg-blue-700 transition-all shadow-md shadow-blue-200 w-fit">
+                                +91 776 208 8957
+                            </a>
+                            <a href="tel:+917017533700"
+                                class="inline-flex items-center justify-center px-6 py-2.5 bg-blue-600 text-white rounded-full text-xs font-bold hover:bg-blue-700 transition-all shadow-md shadow-blue-200 w-fit">
+                                +91 701 753 3700
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h6 class="text-[11px] font-bold text-slate-400 uppercase mb-2">Email:</h6>
+                        <a href="mailto:contact@techad.in"
+                            class="inline-flex items-center justify-center px-6 py-2.5 bg-blue-600 text-white rounded-full text-xs font-bold hover:bg-blue-700 transition-all shadow-md shadow-blue-200 w-fit">
+                            contact@techad.in
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 3: Site Map -->
+                <div>
+                    <h5 class="text-lg font-black text-slate-900 mb-6">Site Map</h5>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Home</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Services</a></li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Blog</a>
+                        </li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Shop</a>
+                        </li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Refund
+                                Policy</a></li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Privacy
+                                Policy</a></li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Terms &
+                                Conditions</a></li>
+                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Contact</a>
+                        </li>
+                        <li><a href="#"
+                                class="text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors">For
+                                Employees</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Search -->
+                <div>
+                    <h5 class="text-lg font-black text-slate-900 mb-6">Search</h5>
+                    <p class="text-sm text-slate-600 mb-6">Looking for something specific? Try a search below!</p>
+                    <div class="relative group">
+                        <input type="text" placeholder="Search here..."
+                            class="w-full px-6 py-4 bg-white border border-slate-200 rounded-xl focus:outline-none focus:border-blue-600 focus:ring-4 focus:ring-blue-50 transition-all text-sm pr-14">
+                        <button
+                            class="absolute right-2 top-2 bottom-2 w-10 bg-blue-600 text-white rounded-lg flex items-center justify-center hover:bg-blue-700 transition-all">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Line -->
+            <div class="pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-xs font-bold text-slate-400 uppercase tracking-widest">© 2026 TECH-AD INDIA NETWORK
+                    SOLUTIONS. ALL RIGHTS RESERVED.</p>
+
+                <!-- Back to Top -->
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+                    class="w-12 h-12 bg-white border border-slate-200 rounded-full flex items-center justify-center hover:bg-blue-600 hover:text-white hover:border-blue-600 transition-all shadow-sm group">
+                    <svg class="w-5 h-5 group-hover:-translate-y-1 transition-transform" fill="none"
+                        stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+    <div class="fixed bottom-6 right-6 z-[2000] flex flex-row-reverse items-center group">
+        <!-- Main Toggle Button -->
+        <div
+            class="w-14 h-14 bg-blue-600 text-white rounded-full flex items-center justify-center shadow-2xl cursor-pointer transition-all duration-300 hover:scale-110 active:scale-95 relative z-50">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+            </svg>
+        </div>
+
+        <!-- Expansion Container (comes out on left) -->
+        <!-- Added pr-3 to fill the interaction gap between button and icons -->
+        <div
+            class="flex flex-row items-center gap-3 pr-3 opacity-0 invisible translate-x-10 transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:visible group-hover:opacity-100 group-hover:translate-x-0">
+
+            <!-- LinkedIn -->
+            <a href="#"
+                class="w-12 h-12 bg-[#0077b5] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                        d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+            </a>
+
+            <!-- X (Twitter) -->
+            <a href="#"
+                class="w-12 h-12 bg-black text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path
+                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
+            </a>
+
+            <!-- Messenger -->
+            <a href="#"
+                class="w-12 h-12 bg-[#0084ff] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                        d="M12 0C5.373 0 0 4.974 0 11.111c0 3.498 1.744 6.614 4.469 8.654V24l4.088-2.242c1.092.303 2.243.464 3.443.464 6.627 0 12-4.974 12-11.111C24 4.974 18.627 0 12 0zm1.291 14.195l-3.078-3.284-6.01 3.284 6.611-7.017 3.147 3.284 5.941-3.284-6.611 7.017z" />
+                </svg>
+            </a>
+
+            <!-- Instagram -->
+            <a href="#"
+                class="w-12 h-12 bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                </svg>
+            </a>
+
+            <!-- Location -->
+            <a href="#"
+                class="w-12 h-12 bg-[#4285F4] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                </svg>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="#"
+                class="w-12 h-12 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform">
+                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                    <path
+                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                </svg>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>
