@@ -149,13 +149,13 @@ document.addEventListener("DOMContentLoaded", () => {
                     <h5 class="text-lg font-black text-slate-900 mb-6">Site Map</h5>
                     <ul class="space-y-3">
                         <li><a href="${r}index.html" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Home</a></li>
-                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Services</a></li>
-                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Blog</a></li>
+                        <li><a href="${r}services/it-infrastructure.html" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Services</a></li>
+                        <li><a href="${r}news-and-stories.html" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Blog</a></li>
                         <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Shop</a></li>
                         <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Refund Policy</a></li>
                         <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Privacy Policy</a></li>
                         <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Terms & Conditions</a></li>
-                        <li><a href="#" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Contact</a></li>
+                        <li><a href="mailto:contact@techad.in" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Contact</a></li>
                         <li><a href="#" class="text-sm font-bold text-slate-900 hover:text-blue-600 transition-colors">For Employees</a></li>
                     </ul>
                 </div>
