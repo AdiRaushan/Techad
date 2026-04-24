@@ -28,9 +28,9 @@ document.addEventListener("DOMContentLoaded", () => {
             </a>
 
             <!-- Mobile Menu Button -->
-            <button class="lg:hidden text-slate-800">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            <button id="mobile-menu-btn" class="lg:hidden text-slate-800 p-2 hover:bg-slate-50 rounded-lg transition-colors">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                 </svg>
             </button>
 
@@ -79,6 +79,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 <a href="https://recodeux.com" class="px-7 py-3 bg-blue-600 hover:bg-blue-700 text-white text-[11px] font-bold uppercase tracking-widest rounded-sm transition-colors">
                     Recodeux.com
                 </a>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Container -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 animate-in slide-in-from-top-4 duration-300">
+            <div class="container mx-auto px-6 py-8">
+                <ul class="flex flex-col gap-6">
+                    <li><a href="${r}index.html" class="text-sm font-bold uppercase tracking-widest text-slate-900">Home</a></li>
+                    <li><a href="${r}services/it-infrastructure.html" class="text-sm font-bold uppercase tracking-widest text-slate-900">Services</a></li>
+                    <li><a href="${r}news-and-stories.html" class="text-sm font-bold uppercase tracking-widest text-slate-900">News & Stories</a></li>
+                    <li><a href="https://recodeux.com" class="text-sm font-bold uppercase tracking-widest text-blue-600">Recodeux.com</a></li>
+                </ul>
             </div>
         </div>
     </nav>`;
@@ -202,4 +214,22 @@ document.addEventListener("DOMContentLoaded", () => {
     injectElement('techad-navbar-placeholder', navBarHTML);
     injectElement('techad-footer-placeholder', footerHTML);
     injectElement('techad-floating-placeholder', floatingMenuHTML);
+
+    // Mobile Menu Toggle Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconPath = document.getElementById('menu-icon-path');
+
+    if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIconPath.setAttribute('d', 'M6 18L18 6M6 6l12 12'); // Close icon
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIconPath.setAttribute('d', 'M4 6h16M4 12h16M4 18h16'); // Menu icon
+            }
+        });
+    }
 });
